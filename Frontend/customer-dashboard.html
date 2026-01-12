@@ -1,0 +1,38 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+    <head> 
+        <meta charset="UTF-8">
+         <title>Customer Dashboard - QuickStock</title> 
+         <link rel="stylesheet" href="css/style.css"> 
+    </head> 
+    <body>
+         <div class="app-container">
+             <header class="header">
+                 <h1>QuickStock</h1> 
+                <p>Customer Billing Dashboard</p> 
+            </header>
+             <div class="card2"> 
+                <div class="items-header"> 
+                    <span>Product</span>
+                    <span></span>
+                    <span>Qty</span> 
+                </div> 
+                <div id="items">
+                     <div class="item-row"> 
+                        <input type="text" class="pname" placeholder="Product name"> 
+                        <input type="number" class="qty" placeholder="Qty"> 
+                </div> 
+            </div> 
+            <div class="actions"> 
+                <button class="btn secondary" onclick="addItem()">+ Add Item</button>
+                <button class="btn primary" onclick="generateBill()">Generate Bill</button>
+             </div>
+             </div> 
+             <div class="card2"> 
+                <h2>Bill History</h2> 
+                <ul id="billList" class="bill-list"></ul> 
+            </div>
+         </div> 
+         <script src="js/customer.js"></script> 
+</body> 
+</html>

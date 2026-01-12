@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>QuickStock | Register</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+    <!-- LEFT SECTION -->
+    <div class="left">
+        <h1 class="logo">QuickStock</h1>
+        <p>Inventory & Billing System</p>
+    </div>
+    <!-- RIGHT SECTION -->
+    <div class="right">
+        <div class="card">
+            <h2>Register</h2>
+            <input type="text" id="regUsername" placeholder="Username">
+            <input type="password" id="regPassword" placeholder="Password">
+            <select id="role">
+                <option value="">Select Role</option>
+                <option value="customer">Customer</option>
+                <option value="admin">Shop Owner</option>
+            </select>
+            <button onclick="register()">Register</button>
+            <p id="regMsg"></p>
+            <a href="login.html">Already registered? Login here</a>
+        </div>
+    </div>
+</div>
+<!-- JS -->
+<script src="js/auth.js"></script>
+</body>
+</html>

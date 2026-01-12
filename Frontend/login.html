@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>QuickStock Login</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Font (optional but looks premium) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="left">
+        <h1 class="logo">QuickStock</h1>
+        <p>Inventory & Billing System</p>
+    </div>
+
+    <div class="right">
+        <div class="card">
+            <h2>Login</h2>
+
+            <input type="text" id="loginUsername" placeholder="Username">
+            <input type="password" id="loginPassword" placeholder="Password">
+
+            <button onclick="login()">Login</button>
+
+            <p id="loginMsg"></p>
+
+            <a href="register.html">New user? Sign up</a>
+        </div>
+    </div>
+
+</div>
+
+<!-- JS -->
+<script src="js/auth.js"></script>
+</body>
+</html>

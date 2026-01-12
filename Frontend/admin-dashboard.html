@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard | QuickStock</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header1">
+  <h1>QuickStock</h1>
+  <p>Admin Inventory Dashboard</p>
+</header>
+
+<div class="container1">
+
+  <!-- Add Product Card -->
+  <div class="card">
+    <h2>Add Product</h2>
+    <div class="form-row">
+      <input id="name" placeholder="Product Name">
+      <input id="price" type="number" placeholder="Price">
+      <input id="quantity" type="number" placeholder="Quantity">
+      <button onclick="addProduct()">Add Product</button>
+    </div>
+  </div>
+
+  <!-- Product List -->
+  <div class="card1">
+    <h2>Product Inventory</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Price (₹)</th>
+          <th>Quantity</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+
+      <tbody id="productTable">
+        <!-- JS will populate -->
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+<script src="js/admin.js"></script>
+</body>
+</html>
